@@ -1,0 +1,12 @@
+/* Menu de base */
+nav { font-family: Arial, sans-serif; }
+.menu-list { list-style: none; padding: 0; margin: 0; display: flex; gap: 1rem; }
+.menu-list li { position: relative; }
+.Projet-btn { background: none; border: none; cursor: pointer; font: inherit; }
+/* Sous-menu caché par défaut */
+.cont-projet { display: none; position: absolute; top: 100%; left: 0; background: #fff; padding: 0.5rem 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); min-width: 160px; }
+.cont-projet li { padding: 0.25rem 1rem; }
+.cont-projet li a { color: #000; text-decoration: none; display: block; }
+/* Afficher le sous-menu au survol ou quand le parent a la classe .open */
+.Projet:hover .cont-projet,
+.Projet.open .cont-projet { display: block; }

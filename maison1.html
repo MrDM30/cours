@@ -1,0 +1,48 @@
+<img fetchpriority="high" decoding="async" width="662" height="657" src="https://simplon.bf/wp-content/uploads/2024/01/Group-1.png" class="attachment-large size-large wp-image-142" alt="" srcset="https://simplon.bf/wp-content/uploads/2024/01/Group-1.png 662w, https://simplon.bf/wp-content/uploads/2024/01/Group-1-300x298.png 300w, https://simplon.bf/wp-content/uploads/2024/01/Group-1-150x150.png 150w" sizes="(max-width: 662px) 100vw, 662px">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="maison1.css">
+</head>
+<body>
+    <header class="h"></header>
+<nav id="mobileMenu">
+   <div>
+    <img src="logo.png" alt="logo">
+    <button class="close-btn" onclick="toggleMenu()">X</button>
+   </div> 
+    <ul class="menu-list">
+        <li><a href="#">À propos</a></li>
+
+        <li class="Projet">
+            <button class="Projet-btn">Projets ▾</button>
+            <ul class="cont-projet">
+                <li><a href="#">Impact en chiffre</a></li>
+                <li><a href="#">Projet</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Formations</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Contacts</a></li>
+        <li><a href="#">Talents</a></li>
+    </ul>
+</nav>
+<button class="open-menu" onclick="toggleMenu()">= Menu</button>
+<script>
+function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("open");
+}
+
+document.querySelectorAll(".Projet-btn").forEach(btn => {
+    btn.addEventListener("click", function() {
+        this.parentElement.classList.toggle("open");
+    });
+});
+</script>
+</body>
+</html>
